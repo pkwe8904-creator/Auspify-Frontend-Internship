@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0ea5e9, #2563eb);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 1.5rem;
+  color: #1e293b;
+}
+
+.dashboard {
+  width: 100%;
+  max-width: 480px;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+header h1 {
+  font-size: 1.8rem;
+  color: #0f172a;
+}
+
+header p {
+  font-size: 0.9rem;
+  color: #64748b;
+  margin-top: 0.3rem;
+}
+
+/* Search Box */
+.search-box {
+  display: flex;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-box input:focus {
+  border-color: #2563eb;
+}
+
+.search-box button {
+  padding: 0.75rem 1.2rem;
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+.search-box button:hover {
+  background: #1d4ed8;
+}
+
+/* Status / Error Message */
+.status-msg {
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 500;
+  min-height: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.status-msg.error {
+  color: #dc2626;
+}
+
+.status-msg.loading {
+  color: #2563eb;
+}
+
+/* Weather Card */
+.weather-card {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}
+
+.location-info h2 {
+  font-size: 1.5rem;
+  color: #0f172a;
+}
+
+.location-info p {
+  color: #475569;
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+.temp-display {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #2563eb;
+  margin: 1rem 0;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.8rem;
+  margin-top: 1.2rem;
+}
+
+.detail-box {
+  background: #ffffff;
+  padding: 0.8rem 0.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.detail-box span {
+  display: block;
+  font-size: 0.8rem;
+  color: #64748b;
+  margin-bottom: 0.3rem;
+}
+
+.detail-box strong {
+  font-size: 1rem;
+  color: #0f172a;
+}
+
+@media (max-width: 480px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}

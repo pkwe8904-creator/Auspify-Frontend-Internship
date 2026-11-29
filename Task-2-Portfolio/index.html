@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Priya Kumari | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="logo">Priya<span>.dev</span></div>
+    <nav class="nav-links">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact" class="btn-nav">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content fade-in">
+      <p class="tagline">Hello, I'm</p>
+      <h1>Priya Kumari</h1>
+      <h2>B.Tech CSE Student & Aspiring Developer</h2>
+      <p class="hero-desc">
+        Passionate about building web applications, computer vision systems, and practical AI tools.
+      </p>
+      <div class="hero-buttons">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2 class="section-title">About Me</h2>
+    <div class="about-box">
+      <p>
+        I am an undergraduate Computer Science and Engineering student at Alliance University, Bengaluru. 
+        I enjoy turning ideas into working software—ranging from responsive web interfaces to machine learning 
+        and computer vision applications. I am also Oracle Java Foundations (1Z0-811) certified and actively 
+        exploring cloud and frontend technologies.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section bg-light">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-tag">HTML5 & CSS3</div>
+      <div class="skill-tag">JavaScript</div>
+      <div class="skill-tag">Python</div>
+      <div class="skill-tag">Java</div>
+      <div class="skill-tag">C / C++</div>
+      <div class="skill-tag">Oracle SQL</div>
+      <div class="skill-tag">YOLOv8 & OpenCV</div>
+      <div class="skill-tag">Streamlit</div>
+      <div class="skill-tag">Microsoft Azure</div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase -->
+  <section id="projects" class="section">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card">
+        <span class="badge">Computer Vision</span>
+        <h3>SmartBin Vision</h3>
+        <p>A smart waste segregation system using YOLO object detection with real-time LED indicators and digital prompts.</p>
+        <div class="tech-stack">Python • YOLOv8 • OpenCV</div>
+      </div>
+
+      <div class="project-card">
+        <span class="badge">AI & Web</span>
+        <h3>AI Resume & Job Matcher</h3>
+        <p>A Streamlit web app that extracts resume text, matches jobs via TF-IDF cosine similarity, and generates AI career feedback.</p>
+        <div class="tech-stack">Python • Streamlit • Scikit-learn</div>
+      </div>
+
+      <div class="project-card">
+        <span class="badge">Research</span>
+        <h3>Smart Campus Crowd Analytics</h3>
+        <p>Computer vision-based participant tracking combining YOLOv8 face detection with CNN age, gender, and emotion classification.</p>
+        <div class="tech-stack">TensorFlow • YOLOv8 • CNN</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section bg-light">
+    <h2 class="section-title">Contact Me</h2>
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <label for="name">Your Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+      </div>
+      <div class="form-group">
+        <label for="email">Your Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required />
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" rows="4" placeholder="Write your message here..." required></textarea>
+      </div>
+      <button type="submit" class="btn-primary">Send Message</button>
+      <p id="formStatus" class="form-status"></p>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 Priya Kumari. Built for Auspify Frontend Internship.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
